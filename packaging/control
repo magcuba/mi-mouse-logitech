@@ -1,0 +1,10 @@
+Package: mi-mouse-logitech
+Version: 1.1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Mi mouse Logitech <magcuba@users.noreply.github.com>
+Depends: python3, python3-gi, python3-evdev, gir1.2-gtk-3.0, ratbagd
+Description: Configurador de botones para Logitech G502 X PLUS
+ Aplicación de escritorio en español con un mapa interactivo del mouse
+ y asignaciones de botones a través del servicio ratbagd.

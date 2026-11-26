@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mi mouse Logitech
+Comment=Configura los botones del Logitech G502 X PLUS
+Exec=mi-mouse-logitech
+TryExec=mi-mouse-logitech
+Icon=mi-mouse-logitech
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=Logitech;G502;Mouse;Ratón;Botones;DPI;
